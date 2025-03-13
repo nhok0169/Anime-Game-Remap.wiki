@@ -11,6 +11,6 @@ The source code is located in the API, so you would want to make your changes ov
 
 <br>
 
-### Procedure
+## Procedure
 **More details steps on how make changes to the software are here:**
 https://anime-game-remap.readthedocs.io/en/latest/makeChanges.html
