@@ -10,7 +10,7 @@ A vertex group remap is a mapping of the vertex groups of one character to the v
 <br>
 
 ## Why find Vertex Group Remaps
-Need to fix how the `Blend.buf` file defines how vertices are anchored within the game
+Need to fix how the `Blend.buf` file that defines how vertices are anchored within the game
 
 <br>
 
