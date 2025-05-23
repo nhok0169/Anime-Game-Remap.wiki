@@ -15,5 +15,5 @@ Need to fix how the `Blend.buf` file defines how vertices are anchored within th
 <br>
 
 ## How to find Vertex Group Remaps
-Visit the link below for a tutorial on finding vertex group remaps:
+**Visit the link below for a tutorial on finding vertex group remaps:** <br>
 https://anime-game-remap.readthedocs.io/en/latest/findVertexGroupRemap.html
