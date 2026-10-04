@@ -7,6 +7,9 @@
 > Note that this tool only finds vertex group remaps based on what is mathematically defined as "closest". Vertex group remaps also require the need of context of determining how bones will move in the game
 
 
+<br>
+<br>
+
 
 ## What is a Vertex Group
 A vertex group is a set of vertices that are usually adjacent to each other within the model of a mod.
