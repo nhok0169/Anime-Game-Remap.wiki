@@ -1,3 +1,13 @@
+> [!TIP]
+> We now provide [AI support](https://github.com/nhok0169/Anime-Game-Remap/blob/master/AI%20Agent%20Help/README.md) to help you find vertex group remaps for you!
+
+> [!TIP]
+> We have a [tool to find vertex group remaps based on what is the closest vertex groups available](https://github.com/nhok0169/Anime-Game-Remap/blob/master/Tools/VGRemapFinder/GI/GIVGRemapFinder.ipynb)
+>
+> Note that this tool only finds vertex group remaps based on what is mathematically defined as "closest". Vertex group remaps also require the need of context of determining how bones will move in the game
+
+
+
 ## What is a Vertex Group
 A vertex group is a set of vertices that are usually adjacent to each other within the model of a mod.
 (You can think of a vertex group as a subgraph of the entire graph that models a mod)
